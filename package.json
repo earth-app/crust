@@ -70,7 +70,7 @@
     "@vueuse/core": "^15.0.0",
     "@vueuse/nuxt": "^15.0.0",
     "gif.js": "^0.2.0",
-    "html-to-image": "^1.11.13",
+    "html-to-image": "^2.0.0",
     "jose": "^6.2.12",
     "luxon": "^3.7.2",
     "nsfwjs": "^4.4.0",
